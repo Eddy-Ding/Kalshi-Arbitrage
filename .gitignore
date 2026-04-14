@@ -1,0 +1,22 @@
+# Sensitive files
+.env
+*.pem
+*.key
+kalshi_private_key.pem
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+
+# IDE
+.vscode/
+.idea/
+
+# Test/debug files
+test_*.py
+debug_*.py
+
+# Data
+data/
